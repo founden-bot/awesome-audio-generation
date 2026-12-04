@@ -60,6 +60,7 @@ Maintained by [Backblaze](https://www.backblaze.com).
 > Hosted APIs for music, background audio, and sound-effect generation.
 
 - **[Beatoven.ai](https://www.beatoven.ai)** – Royalty-free background music from text/mood descriptions. REST API with Python SDK. [Docs](https://github.com/Beatoven/public-api) | SDK: Python
+- **[GenMagic](https://genmagic.co)** – Pay-as-you-go OpenAI-compatible API (`/v1/audio/music`, `/v1/audio/speech`), web studio, and remote MCP server for Google Lyria 3 full songs and clips plus text-to-speech from one prepaid balance with no subscription. [Docs](https://genmagic.co/developers) | SDK: [JS](https://www.npmjs.com/package/genmagic), [Python](https://pypi.org/project/genmagic/)
 - **[Google Lyria](https://ai.google.dev/gemini-api/docs/music-generation)** – Music generation models in the Gemini API (Lyria 3 Clip and Lyria 3 Pro in preview, Lyria 3.5 for longer songs, experimental Lyria RealTime for streaming) producing 44.1 kHz stereo audio from text or images. Python, JavaScript, Go, and Java SDKs. SDK: Python, JavaScript, Go, Java
 - **[Soundraw](https://soundraw.io)** – Enterprise/B2B royalty-free music generation. Up to 1000 songs/month via API. [Docs](https://discover.soundraw.io/api)
 - **[Stability AI (Stable Audio)](https://stability.ai/stable-audio)** – Commercial Stable Audio 2.5 model for music and sound generation. Also available on Replicate and fal.ai.
